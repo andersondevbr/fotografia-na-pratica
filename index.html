@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fotografia na Prática</title>
+<meta name="claude:search" content="Página de vendas de um curso online de fotografia com celular, com galeria de fotos do professor e de alunos, conteúdo dos módulos, preço e botão para se inscrever pelo WhatsApp. Visual escuro e fotográfico, como uma folha de contato de fotógrafo. Landing page, página de vendas de curso.">
+<meta name="description" content="Curso Fotografia na Prática, com o professor Willian dos Santos: 20 aulas, 40 temas e desafios diários para fotografar melhor com o celular que você já tem.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,800;1,500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: caloroso e direto, de professor para aluno
+   IDEA: a folha de contato / mesa de luz do fotógrafo — fotos em moldura com legenda
+   PICTURE: mosaico das fotos do Will no topo, galeria de alunos com crédito
+   COLOUR and TYPE: preto de câmara escura, branco papel, laranja do "na prática"; Montserrat
+   LAYOUT: topo em duas colunas que empilham no celular, faixas largas, botão de WhatsApp sempre à mão */
+:root{--bg:#0d0d0e;--bg2:#161618;--ink:#f4f1ec;--mute:#b5b0a8;--acc:#f2a33a;--acc2:#ffcf7a;--zap:#25d366;--line:#2a2a2d}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.band{padding:clamp(48px,7vw,96px) max(5vw,18px)}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,h3{margin:0;line-height:1.08;text-wrap:balance;font-weight:800;letter-spacing:-.01em}
+h2{font-size:clamp(28px,4vw,44px)}
+.lead{color:var(--mute);font-size:17px;max-width:62ch}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:14px 26px;border-radius:999px;background:var(--zap);color:#062b14;font-weight:800;text-decoration:none;font-size:16px;transition:transform .15s,box-shadow .15s;box-shadow:0 8px 28px rgba(37,211,102,.28)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 34px rgba(37,211,102,.38)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--acc2);outline-offset:3px}
+.btn svg{width:22px;height:22px;flex:none}
+.script{font-style:italic;font-weight:500;color:var(--acc)}
+.frame{background:#f4f1ec;padding:8px 8px 28px;box-shadow:0 18px 40px rgba(0,0,0,.55);position:relative}
+.frame img{width:100%;height:100%;object-fit:cover}
+.frame figcaption{position:absolute;left:10px;right:10px;bottom:6px;font-size:11px;color:#55504a;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:10;background:rgba(13,13,14,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,18px)}
+.logo{text-decoration:none;line-height:1}
+.logo b{display:block;font-weight:800;font-size:20px;letter-spacing:.04em}
+.logo i{font-size:15px}
+.top .btn{min-height:44px;padding:10px 18px;font-size:14px;box-shadow:none}
+@media(max-width:520px){.top .btn span{display:none}.top .btn{padding:10px 12px}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="Fotografia na Prática — início"><b>FOTOGRAFIA</b><i class="script">na prática</i></a>
+    <a class="btn wa" href="https://wa.me/5544991787828?text=Ol%C3%A1%2C%20Will%21%20Vi%20a%20p%C3%A1gina%20do%20curso%20Fotografia%20na%20Pr%C3%A1tica%20e%20quero%20saber%20como%20fa%C3%A7o%20minha%20inscri%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.6-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span>Quero me inscrever</span></a>
+  </div>
+</header>
+
+<style>
+.hero{padding-top:clamp(40px,6vw,80px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.kicker{display:inline-block;font-size:14px;font-weight:600;color:var(--acc2);border:1px solid rgba(242,163,58,.45);border-radius:999px;padding:6px 14px;margin-bottom:22px}
+.hero h1{font-size:clamp(36px,5.4vw,60px)}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--acc)}
+.hero .lead{margin:22px 0 30px}
+.cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
+.cta-row small{color:var(--mute);font-size:14px}
+.sheet{position:relative;aspect-ratio:1/1.02}
+.sheet .frame{position:absolute}
+.sheet .f1{left:0;top:4%;width:56%;aspect-ratio:1;transform:rotate(-4deg);z-index:2}
+.sheet .f2{right:0;top:0;width:44%;aspect-ratio:3/4.4;transform:rotate(3deg)}
+.sheet .f3{left:12%;bottom:0;width:42%;aspect-ratio:1;transform:rotate(2deg);z-index:3}
+.sheet .f4{right:4%;bottom:3%;width:42%;aspect-ratio:1;transform:rotate(-3deg);z-index:2}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.sheet{max-width:520px;width:100%;margin:0 auto}}
+</style>
+<section class="band hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <span class="kicker">Curso online de fotografia · prof. Willian dos Santos</span>
+      <h1>Tire fotos como estas <em>com o celular que você já tem</em></h1>
+      <p class="lead">O curso <strong>Fotografia na Prática</strong> ensina composição, luz, retrato e edição do jeito que se aprende fotografia de verdade: fotografando. São aulas explicadas, desafios diários e acompanhamento do professor, do primeiro clique ao nível avançado.</p>
+      <div class="cta-row">
+        <a class="btn wa" href="https://wa.me/5544991787828?text=Ol%C3%A1%2C%20Will%21%20Vi%20a%20p%C3%A1gina%20do%20curso%20Fotografia%20na%20Pr%C3%A1tica%20e%20quero%20saber%20como%20fa%C3%A7o%20minha%20inscri%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.6-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Quero fazer o curso</a>
+        <small>Inscrição pelo WhatsApp · acesso imediato</small>
+      </div>
+    </div>
+    <div class="sheet" aria-label="Fotos do professor Willian dos Santos">
+      <figure class="frame f2" style="margin:0"><img src="img/por-do-sol.jpg" alt="Silhueta de casal de mãos dadas no pôr do sol, à beira-mar"><figcaption>Pôr do sol · Willian dos Santos</figcaption></figure>
+      <figure class="frame f1" style="margin:0"><img src="img/passaros.jpg" alt="Pássaros amarelos comendo grãos no chão, com folhas verdes ao fundo"><figcaption>Rente ao chão · Willian dos Santos</figcaption></figure>
+      <figure class="frame f3" style="margin:0"><img src="img/margarida.jpg" alt="Margarida vista através de gotas de água sobre fundo preto"><figcaption>Gotas · Willian dos Santos</figcaption></figure>
+      <figure class="frame f4" style="margin:0"><img src="img/bicicleta.jpg" alt="Bicicleta na areia da praia em preto e branco"><figcaption>P&amp;B · Willian dos Santos</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<style>
+.facts{background:var(--acc);color:#1a1206;padding:26px max(5vw,18px)}
+.facts ul{list-style:none;margin:0 auto;padding:0;max-width:1180px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.facts li{font-size:14px;font-weight:600;line-height:1.3}
+.facts b{display:block;font-size:clamp(26px,3vw,36px);font-weight:800;line-height:1.05}
+@media(max-width:700px){.facts ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<div class="facts">
+  <ul>
+    <li><b>20 aulas</b>explicadas, passo a passo</li>
+    <li><b>40 temas</b>abordados no curso</li>
+    <li><b>3 módulos</b>iniciante, intermediário e avançado</li>
+    <li><b>Desafios</b>diários para praticar</li>
+  </ul>
+</div>
+
+<style>
+.learn .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.learn h2{margin-bottom:18px}
+.mods{display:grid;gap:14px;margin-top:28px}
+.mod{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;padding:18px 20px;background:var(--bg2);border:1px solid var(--line);border-radius:14px}
+.mod span{grid-row:span 2;align-self:center;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:rgba(242,163,58,.14);color:var(--acc);font-weight:800}
+.mod h3{font-size:18px}
+.mod p{margin:0;color:var(--mute);font-size:15px}
+.topics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.topic{background:var(--bg2);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.topic img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.topic div{padding:14px 16px 16px}
+.topic h3{font-size:17px;margin-bottom:4px}
+.topic p{margin:0;font-size:14px;color:var(--mute);line-height:1.5}
+@media(max-width:860px){.learn .wrap{grid-template-columns:1fr}}
+@media(max-width:440px){.topics{grid-template-columns:1fr}}
+</style>
+<section class="band learn" id="conteudo">
+  <div class="wrap">
+    <div>
+      <h2>O que você vai aprender</h2>
+      <p class="lead">Nada de teoria solta. Cada tema vem com uma aula explicativa e uma proposta de desafio para você sair fotografando no mesmo dia.</p>
+      <div class="mods">
+        <div class="mod"><span>1</span><h3>Módulo Iniciante</h3><p>Conhecer a câmera do celular, foco, exposição e os primeiros olhares de composição.</p></div>
+        <div class="mod"><span>2</span><h3>Módulo Intermediário</h3><p>Luz natural, retratos, direção de olhar e poses para fotos com mais intenção.</p></div>
+        <div class="mod"><span>3</span><h3>Módulo Avançado</h3><p>Modo PRO, preto e branco, edição e a construção do seu estilo como fotógrafo.</p></div>
+      </div>
+    </div>
+    <div class="topics">
+      <article class="topic"><img src="img/bancos.jpg" alt="Bancos de madeira em perspectiva numa estação de ônibus" loading="lazy"><div><h3>Composição</h3><p>Linhas, perspectiva e ângulos que guiam o olhar de quem vê a foto.</p></div></article>
+      <article class="topic"><img src="img/parque-sol.jpg" alt="Sol entre as árvores de um parque, em preto e branco" loading="lazy"><div><h3>Iluminação</h3><p>Domínio da luz: contraluz, sombra e a hora certa de clicar.</p></div></article>
+      <article class="topic"><img src="img/retrato-taca.jpg" alt="Retrato em preto e branco de mulher com taça de vinho" loading="lazy"><div><h3>Retrato</h3><p>Autorretrato, poses fotográficas e direção de olhar.</p></div></article>
+      <article class="topic"><img src="img/praia-pb.jpg" alt="Estátua e pessoa na orla da praia em preto e branco de alto contraste" loading="lazy"><div><h3>Preto e branco</h3><p>Contraste, textura e uma composição envolvente sem depender da cor.</p></div></article>
+      <article class="topic"><img src="img/patos.jpg" alt="Patos à beira de um lago em preto e branco" loading="lazy"><div><h3>Modo PRO</h3><p>Triângulo de exposição, ISO, velocidade e balanço de branco no celular.</p></div></article>
+      <article class="topic"><img src="img/pes.jpg" alt="Pés descalços caminhando no piso de um banheiro" loading="lazy"><div><h3>Edição</h3><p>Os melhores "temperos" para finalizar a foto no próprio celular.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<style>
+.alunos{background:#f4f1ec;color:#141414}
+.alunos .lead{color:#5b564f}
+.alunos h2 em{font-style:italic;font-weight:500;color:#c4761a}
+.wall{margin-top:36px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;align-items:start}
+.wall figure{margin:0;background:#fff;padding:8px 8px 10px;box-shadow:0 10px 26px rgba(0,0,0,.14)}
+.wall img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.wall figcaption{font-size:13px;font-weight:600;margin-top:8px;line-height:1.3}
+.wall figcaption small{display:block;font-weight:500;color:#6b655d;font-size:12px}
+.wall figure:nth-child(odd){transform:rotate(-1.5deg)}
+.wall figure:nth-child(even){transform:rotate(1.5deg) translateY(14px)}
+@media(max-width:900px){.wall{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){.wall{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band alunos" id="alunos">
+  <div class="wrap">
+    <h2>Fotos de quem aprendeu <em>na prática</em></h2>
+    <p class="lead">Trabalhos de alunos e do grupo Fotografia na Prática, publicados em parceria no Instagram. A foto da lua foi feita com celular por uma aluna que agradece ao curso na legenda.</p>
+    <div class="wall">
+      <figure><img src="img/aluno-arvore-lua.jpg" alt="Árvore iluminada pelo fim de tarde com a lua cheia ao lado" loading="lazy"><figcaption>Lua de morango<small>@thatycoellifotografia · feita com celular</small></figcaption></figure>
+      <figure><img src="img/aluno-fresta-de-luz.jpg" alt="Autorretrato em preto e branco com uma faixa de luz nos olhos" loading="lazy"><figcaption>Fresta de luz<small>@midori.walker.fotografia</small></figcaption></figure>
+      <figure><img src="img/aluno-gotas.jpg" alt="Gotas de água penduradas em uma folha amarela, em macro" loading="lazy"><figcaption>Gotas<small>@svprado</small></figcaption></figure>
+      <figure><img src="img/aluno-frutas.jpg" alt="Natureza-morta de frutas sobre bandeja em fundo preto" loading="lazy"><figcaption>Natureza-morta<small>@francinaldocunha</small></figcaption></figure>
+      <figure><img src="img/aluno-joaninha.jpg" alt="Joaninha coberta de gotas de orvalho sobre um galho" loading="lazy"><figcaption>Macro<small>@svprado</small></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<style>
+.prof .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,5vw,72px);align-items:center}
+.prof .frame{transform:rotate(-2deg);max-width:420px;width:100%;justify-self:center}
+.prof .frame img{aspect-ratio:628/720}
+.prof h2{margin-bottom:18px}
+.prof .lead+.lead{margin-top:14px}
+.ticks{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:10px}
+.ticks li{padding-left:30px;position:relative}
+.ticks li::before{content:"";position:absolute;left:0;top:.42em;width:16px;height:9px;border-left:3px solid var(--acc);border-bottom:3px solid var(--acc);transform:rotate(-45deg)}
+@media(max-width:820px){.prof .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band prof" id="professor">
+  <div class="wrap">
+    <figure class="frame" style="margin:0"><img src="img/will-camera.jpg" alt="Willian dos Santos segurando uma câmera antiga em frente ao rosto" loading="lazy"><figcaption>Willian dos Santos, o Will</figcaption></figure>
+    <div>
+      <h2>Quem vai te ensinar</h2>
+      <p class="lead"><strong style="color:var(--ink)">Willian dos Santos</strong>, o Will, é fotógrafo e criador do Fotografia na Prática. As fotos desta página são dele e dos alunos.</p>
+      <p class="lead">O jeito dele de ensinar é simples: olhar com o coração e fotografar todos os dias. "Dê olhos ao seu coração" é o lema do curso.</p>
+      <ul class="ticks">
+        <li>Atendimento próximo, com tira-dúvidas pelo WhatsApp</li>
+        <li>Avaliação dos seus trabalhos durante o curso</li>
+        <li>Grupo de alunos para trocar fotos e aprender junto</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.offer{background:var(--bg2);border-block:1px solid var(--line)}
+.offer .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:clamp(32px,5vw,64px);align-items:center}
+.card{background:var(--bg);border:2px solid var(--acc);border-radius:20px;padding:30px clamp(20px,4vw,34px);text-align:center}
+.card .name{font-weight:800;font-size:20px;letter-spacing:.03em}
+.card .from{color:var(--mute);margin-top:14px;font-size:15px}
+.card .from s{white-space:nowrap}
+.card .price{font-size:clamp(40px,6vw,54px);font-weight:800;line-height:1.05;color:var(--acc2);white-space:nowrap}
+.card .price small{font-size:18px;font-weight:600;color:var(--ink)}
+.card .pix{margin:8px 0 22px;font-weight:600}
+.card ul{list-style:none;padding:0;margin:0 0 24px;text-align:left;display:grid;gap:8px;font-size:15px}
+.card ul li{padding-left:26px;position:relative}
+.card ul li::before{content:"";position:absolute;left:2px;top:.45em;width:12px;height:7px;border-left:3px solid var(--zap);border-bottom:3px solid var(--zap);transform:rotate(-45deg)}
+.card .btn{width:100%;justify-content:center}
+.card .note{display:block;color:var(--mute);font-size:13px;margin-top:12px}
+.extras{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:26px}
+.extras div{padding:12px 14px;border:1px solid var(--line);border-radius:12px;font-size:14px;color:var(--mute)}
+.extras b{display:block;color:var(--ink);font-size:15px}
+@media(max-width:860px){.offer .wrap{grid-template-columns:1fr}.card{max-width:460px;width:100%;margin:0 auto}}
+</style>
+<section class="band offer" id="inscricao">
+  <div class="wrap">
+    <div>
+      <h2>Comece hoje a fotografar <span class="script">com intenção</span></h2>
+      <p class="lead">Você não precisa de câmera profissional. Precisa de método, prática e alguém olhando suas fotos com você. A inscrição é feita direto com o Will, pelo WhatsApp.</p>
+      <div class="extras">
+        <div><b>Retratos</b>autorretrato, poses e direção de olhar</div>
+        <div><b>Iluminação</b>técnicas e domínio da luz</div>
+        <div><b>Modo PRO</b>o triângulo de exposição aplicado</div>
+        <div><b>Edição mobile</b>finalização no celular</div>
+        <div><b>Essência Monocromática</b>o preto e branco explorado</div>
+        <div><b>Composição</b>como montar a cena</div>
+      </div>
+      <p class="lead" style="font-size:14px;margin-top:14px">O Will também tem cursos rápidos em PDF sobre cada um desses temas. Pergunte pelo pacote completo no WhatsApp.</p>
+    </div>
+    <div class="card">
+      <div class="name">FOTOGRAFIA <span class="script">na prática</span></div>
+      <div class="from">de <s>R$&nbsp;149,00</s> por</div>
+      <div class="price">R$&nbsp;129<small>,00</small></div>
+      <div class="pix">em até 3x no cartão · desconto especial no PIX</div>
+      <ul>
+        <li>20 aulas e 40 temas</li>
+        <li>Desafios diários com aulas explicativas</li>
+        <li>Módulos iniciante, intermediário e avançado</li>
+        <li>Acesso imediato e vitalício</li>
+        <li>Tira-dúvidas e avaliação dos trabalhos</li>
+      </ul>
+      <a class="btn wa" href="https://wa.me/5544991787828?text=Ol%C3%A1%2C%20Will%21%20Vi%20a%20p%C3%A1gina%20do%20curso%20Fotografia%20na%20Pr%C3%A1tica%20e%20quero%20saber%20como%20fa%C3%A7o%20minha%20inscri%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.6-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Garantir minha vaga</a>
+      <span class="note">WhatsApp (44) 99178-7828</span>
+    </div>
+  </div>
+</section>
+
+<style>
+.say .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:30px}
+.say blockquote{margin:0;padding:20px;background:var(--bg2);border:1px solid var(--line);border-radius:14px;font-size:17px;font-weight:600}
+.say cite{display:block;margin-top:10px;font-style:normal;font-size:13px;color:var(--mute);font-weight:500}
+.free{margin-top:40px;display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:center;padding:24px clamp(18px,3vw,30px);border:1px dashed rgba(242,163,58,.6);border-radius:18px}
+.free b{font-size:clamp(28px,4vw,40px);font-weight:800;color:var(--acc);line-height:1}
+.free p{margin:0;color:var(--mute)}
+.free p strong{color:var(--ink)}
+.free a{color:var(--acc2);font-weight:700;white-space:nowrap}
+@media(max-width:860px){.say .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.free{grid-template-columns:1fr}}
+</style>
+<section class="band say">
+  <div class="wrap">
+    <h2>O que estão dizendo</h2>
+    <p class="lead">Comentários deixados no post do curso no Instagram.</p>
+    <div class="grid">
+      <blockquote>"Curso excelente! Diferenciado!"<cite>@si_avila</cite></blockquote>
+      <blockquote>"Maravilhoso curso."<cite>@josy_fotosmobile</cite></blockquote>
+      <blockquote>"Curso muito TOP!!"<cite>@sheilasouza126</cite></blockquote>
+      <blockquote>"Super indico"<cite>@joyceiamca</cite></blockquote>
+    </div>
+    <div class="free">
+      <b>8 min</b>
+      <p><strong>Ainda em dúvida? Fale 8 minutos com o Will, de graça.</strong> Ele ouve sua dificuldade, olha seu trabalho e te orienta antes de você decidir.</p>
+      <a class="wa" href="https://wa.me/5544991787828?text=Ol%C3%A1%2C%20Will%21%20Vi%20a%20p%C3%A1gina%20do%20curso%20Fotografia%20na%20Pr%C3%A1tica%20e%20quero%20saber%20como%20fa%C3%A7o%20minha%20inscri%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar pelo WhatsApp →</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.foot{padding:40px max(5vw,18px) 110px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px}
+.foot nav{display:flex;flex-wrap:wrap;gap:8px 20px}
+.foot a{text-decoration:none;font-weight:600}
+.foot a:hover{color:var(--acc2)}
+.float{position:fixed;right:18px;bottom:18px;z-index:20;width:60px;height:60px;border-radius:50%;background:var(--zap);display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.45);animation:pulse 2.4s infinite}
+.float svg{width:32px;height:32px;fill:#fff}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}60%{box-shadow:0 0 0 14px rgba(37,211,102,0)}}
+</style>
+<footer class="foot">
+  <div class="wrap">
+    <div><strong style="color:var(--ink)">Fotografia na Prática</strong> · prof. Willian dos Santos<br>WhatsApp (44) 99178-7828</div>
+    <nav>
+      <a href="https://www.instagram.com/fotografia_na_pratica_oficial/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/groups/827283124998862/" target="_blank" rel="noopener">Grupo no Facebook</a>
+      <a class="wa" href="https://wa.me/5544991787828?text=Ol%C3%A1%2C%20Will%21%20Vi%20a%20p%C3%A1gina%20do%20curso%20Fotografia%20na%20Pr%C3%A1tica%20e%20quero%20saber%20como%20fa%C3%A7o%20minha%20inscri%C3%A7%C3%A3o." target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
+  </div>
+</footer>
+<a class="float wa" href="https://wa.me/5544991787828?text=Ol%C3%A1%2C%20Will%21%20Vi%20a%20p%C3%A1gina%20do%20curso%20Fotografia%20na%20Pr%C3%A1tica%20e%20quero%20saber%20como%20fa%C3%A7o%20minha%20inscri%C3%A7%C3%A3o." target="_blank" rel="noopener" aria-label="Falar com o Will no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.6-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg></a>
+
+</body>
+</html>
